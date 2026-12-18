@@ -11,7 +11,7 @@
 <body>
   <header class="site-header wrap">
     <a class="brand" href="../#selected-projects" aria-label="Back to selected projects"><img src="./assets/sellora-logo.webp?v=2" alt="Sellora" width="144" height="37"></a>
-    <nav aria-label="Page"><a href="#workflow">Product</a><a href="#testing">Testing</a><a href="#pilot">Pilot</a></nav>
+    <nav aria-label="Page"><a href="#workflow">Product</a><a href="#testing">Testing</a><a href="#videos">Videos</a><a href="#pilot">Pilot</a></nav>
   </header>
   <main>
     <section class="hero wrap" aria-labelledby="title">
@@ -62,6 +62,43 @@
           <li>Mobile card checkout completed in Paystack Test Mode, and staging delivered a Paystack payment webhook.</li>
           <li>The seller received new-order, payment-confirmation and password-reset emails in the test inbox.</li>
         </ul>
+      </div>
+    </section>
+    <section id="videos" class="videos wrap" aria-labelledby="videos-title">
+      <h2 id="videos-title">See Sellora in action.</h2>
+      <p class="videos-intro">A short introduction and a walkthrough using screenshots from Sellora staging.</p>
+      <div class="videos-grid">
+        <article class="video-card" aria-labelledby="pilot-ad-title">
+          <div class="video-heading"><h3 id="pilot-ad-title">Sellora pilot ad</h3><span>15 seconds</span></div>
+          <video class="video-player" controls playsinline preload="none" width="720" height="1280" poster="./assets/sellora-pilot-poster.webp" aria-labelledby="pilot-ad-title">
+            <source src="./assets/sellora-pilot-ad.mp4" type="video/mp4">
+            <a href="./assets/sellora-pilot-ad.mp4">Play the pilot ad</a>
+          </video>
+          <details class="video-transcript">
+            <summary>Read text shown in the ad</summary>
+            <ol>
+              <li>A shop of your own. For Nigerian sellers on WhatsApp.</li>
+              <li>Set up your shop. Add your products, delivery and payment details.</li>
+              <li>Share a link. Take orders. Customers browse and check out from your storefront.</li>
+              <li>Try the seller pilot. Tell me what you sell and how you take orders today. Message me to take part.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="video-card" aria-labelledby="walkthrough-title">
+          <div class="video-heading"><h3 id="walkthrough-title">From setup to delivery</h3><span>12 seconds</span></div>
+          <video class="video-player" controls playsinline preload="none" width="720" height="1280" poster="./assets/sellora-walkthrough-poster.webp" aria-labelledby="walkthrough-title">
+            <source src="./assets/sellora-walkthrough.mp4" type="video/mp4">
+            <a href="./assets/sellora-walkthrough.mp4">Play the staging walkthrough</a>
+          </video>
+          <details class="video-transcript">
+            <summary>Read the walkthrough</summary>
+            <ol>
+              <li>The seller dashboard shows the four steps to open a draft shop.</li>
+              <li>The buyer’s guest checkout shows delivery details and the order total.</li>
+              <li>The test order receipt shows Paid and Delivered.</li>
+            </ol>
+          </details>
+        </article>
       </div>
     </section>
     <section id="pilot" class="pilot wrap" aria-labelledby="pilot-title">
