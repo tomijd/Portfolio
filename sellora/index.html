@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A product design and development case study for Sellora, a storefront and seller workspace for Nigerian social commerce.">
+  <meta name="theme-color" content="#e8dcc7">
+  <title>Sellora · Product design case study</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="../#selected-projects" aria-label="Back to selected projects"><img src="./assets/sellora-logo.webp" alt="Sellora" width="144"></a>
+    <nav aria-label="Page"><a href="#workflow">Product</a><a href="#testing">Testing</a><a href="#pilot">Pilot</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <p class="category">Product design &amp; development</p>
+        <h1 id="title">A shop <em>of their own.</em></h1>
+        <p class="lead">Sellora gives Nigerian WhatsApp sellers a storefront they can share, with one place to manage products, stock and orders.</p>
+        <a class="button" href="#workflow">See how it works</a>
+      </div>
+      <figure class="market"><img src="./assets/market.webp" width="1344" height="756" alt="A market seller handing a wrapped order to a customer under a striped canopy."></figure>
+    </section>
+    <section class="story wrap" aria-labelledby="problem">
+      <p class="category">The problem</p>
+      <div>
+        <h2 id="problem">Selling in a chat means keeping track of everything around it.</h2>
+        <p>A seller can find a customer on WhatsApp and still have to send product photos, quote delivery, check stock, and reconcile a transfer by hand. Sellora gives the seller a link to share in that same conversation and gives the order a place to live after checkout.</p>
+      </div>
+    </section>
+    <section class="workflow wrap" id="workflow" aria-labelledby="workflow-title">
+      <p class="category">The product</p>
+      <h2 id="workflow-title">From shop setup to delivery.</h2>
+      <div class="journey">
+        <article class="feature">
+          <h3>Set up the shop</h3>
+          <p>The dashboard guides sellers through their business profile, products, delivery fees and payment method. The seller publishes once the shop is ready.</p>
+        </article>
+        <article class="feature">
+          <h3>Share a link and take orders</h3>
+          <p>Buyers browse a storefront and check out as guests. Checkout shows the items, delivery charge, total and available payment method.</p>
+        </article>
+        <article class="feature">
+          <h3>Verify payment and fulfil</h3>
+          <p>Sellers confirm bank transfers against incoming payments, then update the order as it moves through fulfilment. Buyers can check the status on their receipt.</p>
+        </article>
+      </div>
+      <div class="screens">
+        <figure class="desktop"><img src="./assets/desktop-checkout.jpg" alt="Desktop checkout with contact and delivery information next to the order summary." loading="lazy"><figcaption>Guest checkout · desktop</figcaption></figure>
+        <figure class="phone"><img src="./assets/seller-dashboard.jpg" alt="Mobile seller dashboard with the four steps to open a draft shop." loading="lazy"><figcaption>Seller onboarding · mobile</figcaption></figure>
+      </div>
+    </section>
+    <section class="story wrap" id="testing" aria-labelledby="testing-title">
+      <p class="category">What we verified</p>
+      <div>
+        <h2 id="testing-title">Real workflows on staging.</h2>
+        <ul class="evidence">
+          <li>Fresh mobile signup completed email confirmation and created a draft shop using a Mailtrap sandbox inbox.</li>
+          <li>Desktop bank-transfer checkout reached Paid and Delivered after seller verification and fulfilment of a test order.</li>
+          <li>Mobile card checkout completed in Paystack Test Mode, and staging delivered a Paystack payment webhook.</li>
+          <li>The seller received new-order, payment-confirmation and password-reset emails in the test inbox.</li>
+        </ul>
+      </div>
+    </section>
+    <section id="pilot" class="pilot wrap" aria-labelledby="pilot-title">
+      <div>
+        <p class="category">Seller pilot</p>
+        <h2 id="pilot-title">Do you sell through WhatsApp?</h2>
+        <p>Tell me what you sell and how you take orders today. I’m looking for Nigerian sellers to try the shop setup and share feedback.</p>
+      </div>
+      <a class="button" href="mailto:jjareajadi@gmail.com?subject=Sellora%20seller%20pilot">Ask about the pilot</a>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a href="../#selected-projects">Oluwatomisin Jare-Ajadi · Portfolio</a><a href="#title">Back to top</a></footer>
+</body>
+</html>
