@@ -72,3 +72,8 @@ h3{font-size:1.3rem}
 .video-transcript li+li{margin-top:7px}
 @media(max-width:760px){.videos-grid{grid-template-columns:1fr}}
 @media(max-width:420px){.site-header nav{flex-wrap:wrap;justify-content:flex-end;row-gap:5px}}
+
+/* Hero typography */
+h1{max-width:none;line-height:.98;letter-spacing:-.06em;font-size:clamp(3.4rem,5.2vw,5.2rem)}
+.hero-break{display:block}
+@media(max-width:760px){.hero-break{display:none}}
